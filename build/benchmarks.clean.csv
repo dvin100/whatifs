@@ -1,0 +1,2 @@
+scenario_id,trade_date,business_date,gfs_id,entity_id,index_id,benchmark_weight_security,next_benchmark_weight,future_benchmark_weight_security,future_business_date,share_rank,arrival_time,index_weight_date,security_reference_date,share_rank_date,benchmark_weight_entity,future_benchmark_weight_entity,emn_benchmark_placeholder
+863212086241,2026-04-16,2026-04-16,13737,357076.0,754751,0.0,0.0,0.0,,PRIMARY,2026-04-16 09:07:22,,2026-04-15,2026-04-15,0.0,0.0,0.0

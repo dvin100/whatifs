@@ -1,0 +1,6 @@
+# Local development config. Copy to config.yaml and fill in.
+# config.yaml is gitignored. For Databricks Apps runtime this file is NOT used;
+# the app generates Lakebase OAuth credentials via the injected service principal.
+databricks_profile: "FEVM-DEMO"
+lakebase_endpoint: "projects/whatif-scenarios/branches/production/endpoints/primary"
+pg_database: "databricks_postgres"

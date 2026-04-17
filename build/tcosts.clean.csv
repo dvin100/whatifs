@@ -1,0 +1,2 @@
+scenario_id,trade_date,business_date,gfs_id,strategy,model_version,size,slope,arrival_time
+863212086241,2026-04-16,2026-04-15,1,VP20,1,0.0,0.0001166342447087284,2026-04-16 06:47:20

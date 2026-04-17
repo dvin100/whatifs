@@ -1,0 +1,2 @@
+scenario_id,trade_date,business_date,gfs_id,model_id,model_name,corporate_action_adjustment_factor,shares,external_filled,external_ongoing,internal_filled,internal_type,shares_settled,projected_shares_settled,arrival_time,is_overwritten,universe_date,positions_date,holdings_date
+863212086241,2026-04-16,2026-04-16,9619,901,gfs_quality_13030,1.0,0.0,0,0,0,,0.0,0.0,2026-04-16 09:07:24,False,2026-04-15,2026-04-15,2026-04-15

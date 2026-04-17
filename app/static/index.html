@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What-If Scenarios</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1>What-If Scenarios</h1>
+      <div class="subtitle">Lakebase-backed experience and scenario explorer</div>
+    </div>
+    <div class="header-user" id="header-user"></div>
+  </header>
+
+  <main>
+    <section id="selector-section">
+      <h2>Select an experience</h2>
+      <div class="selector-row">
+        <label for="experience-select" class="visually-hidden">Experience</label>
+        <select id="experience-select">
+          <option value="">-- choose an experience --</option>
+        </select>
+        <button type="button" id="new-experience-btn" class="btn btn-primary">
+          + New experience
+        </button>
+      </div>
+    </section>
+
+    <section id="experience-details-section" hidden>
+      <h2>Experience details</h2>
+      <div id="experience-details" class="detail-card"></div>
+    </section>
+
+    <section id="scenarios-section" hidden>
+      <h2>Related scenarios</h2>
+      <div id="scenarios-table-wrap" class="table-wrap"></div>
+    </section>
+
+    <section id="scenario-details-section" hidden>
+      <div class="section-header">
+        <h2>Scenario data</h2>
+        <button type="button" id="save-scenario-btn" class="btn btn-primary" hidden>
+          Save scenario
+        </button>
+      </div>
+      <div id="save-status" class="save-status"></div>
+      <div id="scenario-tables"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Data source: Lakebase Autoscaling &mdash; <code>whatif-scenarios</code></span>
+  </footer>
+
+  <!-- Create experience modal -->
+  <div id="experience-modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="experience-modal"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="experience-modal-title">
+      <div class="modal-header">
+        <h3 id="experience-modal-title">Create new experience</h3>
+        <button type="button" class="modal-close" data-close="experience-modal" aria-label="Close">&times;</button>
+      </div>
+      <form id="experience-form" class="modal-body">
+        <label>
+          <span>Experience name</span>
+          <input type="text" name="experience_name" required autocomplete="off" />
+        </label>
+        <label>
+          <span>Description</span>
+          <textarea name="description" rows="4"></textarea>
+        </label>
+        <div class="modal-error" id="experience-modal-error" hidden></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close="experience-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save experience</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Clone scenario modal -->
+  <div id="scenario-modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="scenario-modal"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="scenario-modal-title">
+      <div class="modal-header">
+        <h3 id="scenario-modal-title">Clone a scenario</h3>
+        <button type="button" class="modal-close" data-close="scenario-modal" aria-label="Close">&times;</button>
+      </div>
+      <form id="scenario-form" class="modal-body">
+        <label>
+          <span>Scenario to clone</span>
+          <select name="source_scenario_id" id="source-scenario-select" required>
+            <option value="">-- choose a scenario --</option>
+          </select>
+        </label>
+        <label>
+          <span>New scenario description</span>
+          <input type="text" name="description" required autocomplete="off" />
+        </label>
+        <div class="modal-error" id="scenario-modal-error" hidden></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close="scenario-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save scenario</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

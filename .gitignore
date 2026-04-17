@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local dev credentials — never commit
+app/config.yaml
+config.yaml
+.env
